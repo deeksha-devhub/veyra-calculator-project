@@ -1,18 +1,20 @@
-*{
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: cursive;
-    background: linear-gradient(135deg,#F8F4FF,#EDE5FF,#FFF0F5);
+    background: linear-gradient(135deg, #F8F4FF, #EDE5FF, #FFF0F5);
     color: #292443;
     min-height: 100vh;
     padding: 30px;
+    transition: 0.3s;
 }
 
-.header{
+.header {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -20,30 +22,32 @@ body{
     margin-bottom: 45px;
 }
 
-.logo{
+.logo {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg,#B99AFF,#8055E8);
+    background: linear-gradient(135deg, #B99AFF, #8055E8);
     color: white;
     font-weight: 800;
     font-size: 33px;
+    display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 20px;
     box-shadow: 0 8px 20px #B99AFF70;
 }
 
-.header h1{
+.header h1 {
     font-size: 32px;
     font-weight: 800;
     letter-spacing: 1px;
 }
-.header p{
+
+.header p {
     font-size: 14px;
     color: #82779D;
 }
 
-.container{
+.container {
     max-width: 1200px;
     margin: 0 auto;
     display: grid;
@@ -52,11 +56,11 @@ body{
     align-items: start;
 }
 
-.intro{
+.intro {
     padding: 20px 0;
 }
 
-.tagline{
+.tagline {
     color: #9166DE;
     font-size: 13px;
     font-weight: 650;
@@ -64,128 +68,131 @@ body{
     margin-bottom: 18px;
 }
 
-.intro h2{
+.intro h2 {
     font-size: 37px;
     line-height: 1.2;
     margin-bottom: 38px;
 }
 
-.intro h2 span{
+.intro h2 span {
     color: #9166DE;
 }
 
-.description{
+.description {
     color: #827A98;
     font-size: 14px;
     line-height: 1.9;
     margin-bottom: 30px;
 }
 
-.features{
+.features {
     display: grid;
     gap: 15px;
 }
 
-.feature-card{
+.feature-card {
     background: #FFFFFFB8;
     padding: 18px;
-    border: 1px solid #FFFFFF;
+    border: 1px solid white;
     border-radius: 18px;
     box-shadow: 0 8px 25px #58447812;
     transition: 0.3s;
-
 }
 
-.feature-card:hover{
-    transform: translate(-5px);
-    box-shadow: 0 12px 25px #8d70BD12;
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #8d70BD20;
 }
 
-.feature span{
+.feature-card span {
     font-size: 25px;
 }
 
-.feature-card h3{
+.feature-card h3 {
     font-size: 16px;
     margin: 8px 0 5px;
 }
 
-.feature-card p{
+.feature-card p {
     font-size: 12px;
-    color: #8980a3;
+    color: #8980A3;
 }
-.calculator{
+
+/* Calculator */
+
+.calculator {
     width: 100%;
     min-width: 0;
     background: white;
     border-radius: 25px;
     padding: 20px;
-    box-shadow: 0 15px 40px #7855b525;
+    box-shadow: 0 15px 40px #7855B525;
+    transition: 0.3s;
 }
-.calculator-header{
+
+.calculator-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 25px;
-
 }
 
-.calculator-header h2{
+.calculator-header h3 {
     font-size: 22px;
 }
 
-.calculator-header p{
-    color: #9b8ab9;
+.calculator-header p {
+    color: #9B8AB9;
     font-size: 10px;
     letter-spacing: 1px;
     margin-top: 4px;
 }
-.theme-button{
-    background: #e7def8;
+
+.theme-button {
+    background: #E7DEF8;
     color: #8055E8;
     border: none;
     border-radius: 12px;
     padding: 12px;
     font-size: 20px;
     cursor: pointer;
-    margin-bottom: 7px;
 }
 
-.display{
-    background: linear-gradient(135deg, #7e55dc,#3a275e);
+.display {
+    background: linear-gradient(135deg, #7E55DC, #3A275E);
     color: white;
-    padding: 25px 20px ;
+    padding: 25px 20px;
     border-radius: 23px;
     text-align: right;
     margin-bottom: 22px;
     box-shadow: inset 0 2px 10px rgb(232, 125, 189);
-    overflow-wrap:anywhere;
+    overflow-wrap: anywhere;
 }
 
-.expression{
+.expression {
     color: #C7B7E9;
     font-size: 14px;
     margin-bottom: 12px;
 }
 
-.result{
+.result {
     font-size: 38px;
     font-weight: 600;
 }
 
-.buttons{
+.buttons {
     display: grid;
-    grid-template-columns: repeat(4,minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px;
 }
 
-.buttons button{
+.buttons button {
     width: 100%;
     min-width: 0;
     height: 58px;
     border: none;
     border-radius: 16px;
-    background: #f4f0fc;
+    background: #F4F0FC;
     color: #39304F;
     font-family: inherit;
     font-size: 18px;
@@ -193,77 +200,86 @@ body{
     cursor: pointer;
     transition: 0.25s;
     box-shadow: 0 4px 10px #8C6AC010;
-
 }
 
-.buttons button:hover{
+.buttons button:hover {
     background: #E6DAFF;
-    transform: translatYe(-3px);
+    transform: translateY(-3px);
 }
-.buttons button:active{
+
+.buttons button:active {
     transform: scale(0.94);
 }
 
-.buttons .utility{
+.buttons .utility {
     background: #E6DAFF;
-    color:#B44D80
+    color: #B44D80;
 }
-.buttons .operator{
-    background: linear-gradient(135deg, #B99AFF,#9166DE);
+
+.buttons .operator {
+    background: linear-gradient(135deg, #B99AFF, #9166DE);
     color: white;
     box-shadow: 0 5px 12px #9166DE35;
 }
 
-.buttons .operator:hover{
+.buttons .operator:hover {
     background: #8055E8;
 }
-.buttons .zero{
+
+.buttons .zero {
     grid-column: span 2;
 }
-.calculator-note{
+
+.calculator-note {
     text-align: center;
     color: #A092B8;
     font-size: 10px;
     margin-top: 20px;
 }
 
-.history{
-    background: #f4c4f9;
+/* History */
+
+.history {
+    background: #F4C4F9;
     padding: 25px;
     border-radius: 25px;
-    border: 1px solid #FFFFFF;
+    border: 1px solid white;
     box-shadow: 0 15px 40px #7855B515;
 }
-.history-header{
+
+.history-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 25px;
 }
-.history-header h2{
+
+.history-header h2 {
     font-size: 19px;
 }
-.history-header span{
+
+.history-header span {
     font-size: 22px;
 }
 
-.history-item{
+.history-item {
     background: #F8F5FD;
     border-radius: 14px;
     padding: 15px;
     margin-bottom: 12px;
 }
 
-.history-item p{
+.history-item p {
     color: #9688AD;
     font-size: 12px;
 }
-.history-item h3{
+
+.history-item h3 {
     font-size: 19px;
     margin-top: 5px;
 }
 
-.clear-history{
+.clear-history {
     width: 100%;
     padding: 13px;
     border-radius: 13px;
@@ -275,9 +291,12 @@ body{
     cursor: pointer;
     transition: 0.3s;
 }
-.clear-history:hover{
+
+.clear-history:hover {
     background: #F1E9FF;
 }
+
+/* Footer */
 
 .footer {
     text-align: center;
@@ -286,32 +305,96 @@ body{
     font-size: 12px;
     line-height: 2;
 }
-@media(max-width: 1000){
-    .container{
+
+/* Dark theme */
+
+body.dark-mode {
+    background: linear-gradient(135deg, #211A35, #302344, #422A48);
+    color: white;
+}
+
+.dark-mode .calculator {
+    background: #302744;
+}
+
+.dark-mode .calculator-header h3 {
+    color: white;
+}
+
+.dark-mode .history {
+    background: #493354;
+}
+
+.dark-mode .history-item {
+    background: #302744;
+    color: white;
+}
+
+.dark-mode .history-item h3 {
+    color: white;
+}
+
+.dark-mode .description,
+.dark-mode .header p {
+    color: #C4B6D9;
+}
+
+.dark-mode .feature-card {
+    background: #302744;
+    border-color: #493A5B;
+}
+
+.dark-mode .feature-card h3 {
+    color: white;
+}
+
+.dark-mode .feature-card p {
+    color: #C4B6D9;
+}
+
+.dark-mode .footer {
+    color: #C4B6D9;
+}
+
+/* Responsive design */
+
+@media (max-width: 1000px) {
+    .container {
         grid-template-columns: 1fr 1fr;
     }
-    .intro{
-        grid-column: 1/ -1;
+
+    .intro {
+        grid-column: 1 / -1;
     }
-    .features{
+
+    .features {
         grid-template-columns: repeat(3, 1fr);
     }
-    .history{
-        grid-column: 1/ -1;
+
+    .history {
+        grid-column: 1 / -1;
     }
 }
 
-@media(max-width: 650){
-    body{
+@media (max-width: 650px) {
+    body {
         padding: 15px;
     }
-    .container{
+
+    .container {
         grid-template-columns: 1fr;
     }
-    .intro, .history{
+
+    .intro,
+    .history {
         grid-column: auto;
     }
-    .features{
+
+    .features {
         grid-template-columns: 1fr;
+    }
+
+    .intro h2 {
+        font-size: 30px;
     }
 }
